@@ -2,4 +2,7 @@
 - 페이지 무한스크롤
 - 이미지 lazyLoad
 
+<br />
+
 ## <a href="https://github.com/jhoon9494/travel_maker/wiki/Refactoring">🛠️ Refactoring</a>
+-관심사 분리
