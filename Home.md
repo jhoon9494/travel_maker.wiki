@@ -6,7 +6,7 @@
 
 <br />
 
-## <a href="https://github.com/jhoon9494/travel_maker/wiki/Refactoring">🛠️ Refactoring</a>
+## 🛠️ Refactoring
 ### 리팩토링 목적
 - 기존에 작성된 코드는 여러 관심사가 한 컴포넌트에 집중되어 있고, 추상화가 적절히 이루어지지 않아 코드 가독성이 좋지 않았습니다.
 - 리팩토링을 통해 관심사 및 재사용 여부에 따라 코드를 분리하고자 하였습니다.
